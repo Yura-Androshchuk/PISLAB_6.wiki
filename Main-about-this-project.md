@@ -1,11 +1,23 @@
-Restaurant project
-![](https://i.ibb.co/m9QHNpG/09-10-2019-Androshchuk.jpg)
+## Restaurant project
 
-Purpose of creating
+
+![](https://i.ibb.co/rcHNM9H/restaurant-logo-template-260nw-1254530365.png)
+
+## Purpose of creating
 To make a website where u can registrate then authenticate and make orders in our restaurant.
 
-Developer
+## Developer
 Androshchuk Yurii
+
+## Main Functions
+* Registration
+* Authentication
+* Adding, updating and deleting orders, menu and ingredients
+
+## Project Structure
+* Data access layer (DAL) - accessing data from database
+* Business logic layer (BLL) - main business functionality
+* Presentation layer (PL) - web api project, Angular is used ti diplay information
 
 
 
