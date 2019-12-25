@@ -16,6 +16,7 @@ Androshchuk Yurii
 
 ## Project Structure
 * Data access layer (DAL) - accessing data from database
+  * Dao, Unit of work and Repository patterns were used.
 * Business logic layer (BLL) - main business functionality
 * Presentation layer (PL) - web api project, Angular is used ti diplay information
 
