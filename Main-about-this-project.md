@@ -17,8 +17,21 @@ Androshchuk Yurii
 ## Project Structure
 * Data access layer (DAL) - accessing data from database
   * Dao, Unit of work and Repository patterns were used.
-* Business logic layer (BLL) - main business functionality
-* Presentation layer (PL) - web api project, Angular is used ti diplay information
+  * Database - SqlServer.
+  * Entity Framework Core 3.0.
+* Business logic layer (BusinessLogic) - main business functionality
+  * Has models which are mapped with DAL models.
+  * DI in services.
+  * Here you can find main functions as business logic.
+* Presentation layer (PL) - Web API project.
+  * Has models which are mapped with BLL models.
+  * This is a layer with controllers.
+  * We call Business logic functions in controllers here.
+  * Constructor Injection, implement of IoC Containers.
+
+
+*Angular was used to display models 
+There are models, services, auth.component(to work with tokens and authentication)
 
 
 
