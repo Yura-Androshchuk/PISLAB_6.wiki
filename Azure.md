@@ -1,1 +1,1 @@
-### In development
+[Azure link](https://testregistrationpis.azurewebsites.net/swagger/index.html)
