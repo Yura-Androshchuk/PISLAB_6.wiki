@@ -6,8 +6,9 @@
 ## Purpose of creating
 To make a website where u can registrate then authenticate and make orders in our restaurant.
 
-## Developer
-Androshchuk Yurii
+## Developers
+Androshchuk Yuri
+Sutyr Kiril
 
 ## Main Functions
 * Registration
